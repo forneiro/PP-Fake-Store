@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="expand-body">
+    <header class="header">
+      <nav class="nav container">
+        <ul class="nav__items">
+          <li><a class="nav__link" href="../index.html">Home</a></li>
+          <div class="nav__bar">
+            <li class="nav__item">
+              <a class="nav__link hidden" href="#">Cart</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#">Log In</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="../views/signup.html">Sign Up</a>
+            </li>
+          </div>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main container">
+      <form id="login-form" class="form" action="">
+        <!--logIn -> form-->
+        <legend class="form__legend">Inicia sesión</legend>
+        <div class="form__fields--logIn">
+          <!--logIn__fields -> form__fields-->
+          <p class="form__field">
+            <!--logIn__field -> form__field -->
+            <label class="form__label" for="login-name">Name</label>
+            <!--logIn__label -> form__label -->
+            <input id="login-name" class="form__input" type="text" />
+            <!--logIn__input -> form__input -->
+          </p>
+          <p class="form__field">
+            <label class="form__label" for="login-email">Password</label>
+            <input id="login-password" class="form__input" type="password" />
+          </p>
+        </div>
+        <button class="btn">Submit</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p class="container">
+        Derechos de los productos acreditados a la
+        <a class="footer__enlace" href="https://fakestoreapi.com/"
+          >Fake Store API</a
+        >
+      </p>
+    </footer>
+
+    <script src="../scripts/login.js"></script>
+  </body>
+</html>

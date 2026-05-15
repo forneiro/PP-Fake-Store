@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="expand-body">
+    <header class="header">
+      <nav class="nav container">
+        <ul class="nav__items">
+          <li><a class="nav__link" href="../index.html">Home</a></li>
+          <div class="nav__bar">
+            <li class="nav__item">
+              <a class="nav__link hidden" href="#">Cart</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="../views/login.html">Log In</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#">Sign Up</a>
+            </li>
+          </div>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main container">
+      <form id="signup" class="form" action="">
+        <legend class="form__legend">Regístrate</legend>
+        <div class="form__fields--signUp">
+          <p class="form__field">
+            <label class="form__label" for="signup-name">Name</label>
+            <input id="signup-name" class="form__input" type="text" />
+          </p>
+          <p class="form__field">
+            <label class="form__label" for="signup-password">Password</label>
+            <input id="signup-password" class="form__input" type="password" />
+          </p>
+          <p class="form__field">
+            <label class="form__label" for="signup-password-repeat"
+              >Repeat Password</label
+            >
+            <input
+              id="signup-password-repeat"
+              class="form__input"
+              type="password"
+            />
+          </p>
+          <p class="form__field">
+            <label class="form__label" for="signup-email">Email</label>
+            <input id="signup-email" class="form__input" type="email" />
+          </p>
+        </div>
+        <button id="signup-submit" class="btn">Submit</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p class="container">
+        Derechos de los productos acreditados a la
+        <a class="footer__enlace" href="https://fakestoreapi.com/"
+          >Fake Store API</a
+        >
+      </p>
+    </footer>
+
+    <script src="../scripts/signup.js"></script>
+  </body>
+</html>
