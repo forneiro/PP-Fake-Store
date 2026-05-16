@@ -31,7 +31,7 @@ fetch(`https://fakestoreapi.com/products/${itemId}`)
     </div>
     <div class="product-selected__info">
         <h3>${data.title}</h3>
-        <p>${data.price}</p>
+        <p>$${data.price}</p>
         <p>${data.description}</p>
         <div>
           <button id="add-to-cart" class="btn-cart">Add to cart</button>
