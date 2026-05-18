@@ -10,7 +10,6 @@ const linkCart = document.getElementById("cart");
 const itemId = JSON.parse(localStorage.getItem("fkProductSelectedId"));
 const users = JSON.parse(localStorage.getItem("fkUsers"));
 const userActive = users.find((user) => user.isActive === true);
-console.log(itemId);
 
 if (userActive) {
   linkLogIn.classList.add("hidden");

@@ -1,0 +1,22 @@
+/* Product */
+.product-selected {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.product-selected__img {
+  max-width: 20rem;
+}
+
+.product-selected__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .product-selected {
+    flex-direction: column;
+  }
+}

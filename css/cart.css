@@ -1,0 +1,19 @@
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.cart-product {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--primary-color);
+}
+
+.cart-product__header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart-product__info {
+  flex: 2;
+}
