@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: 4rem;
+  margin-top: 4rem;
 }
 
 .cart-product {
@@ -16,4 +17,20 @@
 
 .cart-product__info {
   flex: 2;
+}
+
+.cart-buy__dialog {
+  background-color: var(--white);
+  color: var(--black);
+  padding: 2rem 1.4rem;
+  border: 4px solid var(--black);
+  border-radius: 1.2rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cart-buy__info {
+  margin-bottom: 2rem;
 }
